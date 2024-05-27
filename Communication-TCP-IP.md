@@ -3,7 +3,9 @@ Le protocole TCP-IP permet une communication entre deux machines au niveau de la
 Il se deroule de la maniere suivante :
 
 1.Connection
+
 2.Transferts
+
 3.Fin de la connection
 
 ### 1. Le client tente de se connecter en envoyant un paquet bonjour au serveur.
