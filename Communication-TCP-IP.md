@@ -19,6 +19,6 @@ A la fin, ils se mettent d'accord sur un port ou ils vont travailler ensemble
 
 ### 3. Le client se deconnecte du serveur, ou bien le serveur met fin a la communication.
 
-Ainsi, pour 
+Ainsi, pour communiquer, on va utiliser socket
 
 Source : https://fr.wikipedia.org/wiki/Transmission_Control_Protocol
