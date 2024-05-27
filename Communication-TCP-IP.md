@@ -19,6 +19,11 @@ A la fin, ils se mettent d'accord sur un port ou ils vont travailler ensemble
 
 ### 3. Le client se deconnecte du serveur, ou bien le serveur met fin a la communication.
 
-Ainsi, pour communiquer, on va utiliser socket
+Ainsi, pour appliquer le protocol, on va devoir ;
+
+Creer un port d'ecoute (celui specifie en argument)
+Faire des liaisons individuelle avec les clients tentant de se connecter (se ref a comment irssi applique le protocole IRC, ou juste le protocole en lui meme)
+Finalement, gerer les comm.
+
 
 Source : https://fr.wikipedia.org/wiki/Transmission_Control_Protocol
