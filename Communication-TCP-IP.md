@@ -8,7 +8,7 @@ Il se deroule de la maniere suivante :
 
 3. Fin de la connection
 
-### 1. Le client tente de se connecter en envoyant un paquet bonjour au serveur.
+### 1. Le client tente de se connecter en envoyant un paquet "bonjour" au serveur.
 
 Pour cela, socket d'ecoute du serveur recoit le paquet bonjour
 
